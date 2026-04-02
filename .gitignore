@@ -1,0 +1,30 @@
+# Archivos de estado de Terraform
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Variables sensibles
+terraform.tfvars
+!terraform.tfvars.example
+
+# Módulos de Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Archivos de crash
+crash.log
+crash.*.log
+
+# Claves privadas
+*.pem
+*.pub
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log

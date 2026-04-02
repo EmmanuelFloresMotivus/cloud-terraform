@@ -1,0 +1,5 @@
+# Variables sensibles - NO subir a GitHub
+# Crear este archivo localmente con tus valores reales
+
+allowed_ssh_cidr = "187.189.93.104/32"
+key_name         = "bastion-key"
